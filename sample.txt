@@ -1,0 +1,4 @@
+Python is a popular programming language.
+Python is easy to learn, and Python is used in many projects.
+A word counter can count words in a text file.
+This project uses Python, loops, random numbers, strings, and dictionaries.
